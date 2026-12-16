@@ -3,127 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Petite École — Support</title>
+    <title>Aide et contact — La Petite École</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * { box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-            background: #FDF6E3;
-            color: #1D3557;
-            line-height: 1.7;
-            padding: 2rem 1rem;
+            margin: auto;
+            max-width: 46rem;
+            padding: 1rem;
+            background: #fdf6e3;
+            color: #1d3557;
+            font: 1rem/1.55 system-ui, sans-serif;
         }
-        .container {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-        .logo {
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-        .logo span {
-            font-size: 2.5rem;
-        }
-        h1 {
-            font-size: 1.8rem;
-            color: #2D6A4F;
-            margin-bottom: 0.5rem;
-            text-align: center;
-        }
-        .subtitle {
-            text-align: center;
-            color: #666;
-            margin-bottom: 2rem;
-            font-size: 0.95rem;
-        }
-        h2 {
-            font-size: 1.2rem;
-            color: #2D6A4F;
-            margin: 1.8rem 0 0.6rem;
-            padding-bottom: 0.3rem;
-            border-bottom: 2px solid #D8F3DC;
-        }
-        p { margin-bottom: 1rem; }
-        .card {
+        header, footer { text-align: center; }
+        a { color: var(--accent, #23583f); text-underline-offset: .2em; }
+        a:hover { text-decoration-thickness: 2px; }
+        a:focus-visible { outline: 3px solid #a33d11; outline-offset: 3px; }
+        header a, footer a { display: inline-block; padding: .75rem; }
+        h1 { margin: .5rem 0; font: bold 2.25rem Georgia, serif; color: #23583f; }
+        section {
+            --accent: #236246;
             background: white;
-            border-radius: 16px;
-            padding: 2rem;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+            border: 1px solid #e6e1d5;
+            border-top: .35rem solid var(--accent);
+            border-radius: 1rem;
+            padding: clamp(1rem, 4vw, 2rem);
+            margin: 1rem 0;
+            scroll-margin-top: 1rem;
+            box-shadow: 0 5px 16px #5139150d;
         }
-        .faq { margin: 1rem 0; }
-        .faq-q {
-            font-weight: 700;
-            color: #2D6A4F;
-            margin-bottom: 0.3rem;
-        }
-        .faq-a {
-            margin-bottom: 1.2rem;
-            padding-left: 1rem;
-            border-left: 3px solid #D8F3DC;
-        }
-        .contact-box {
-            background: #D8F3DC;
-            border-radius: 12px;
-            padding: 1.5rem;
-            text-align: center;
-            margin-top: 1.5rem;
-        }
-        .contact-box a {
-            color: #2D6A4F;
-            font-weight: 700;
-            font-size: 1.1rem;
-        }
-        .footer {
-            text-align: center;
-            margin-top: 2rem;
-            color: #999;
-            font-size: 0.85rem;
-        }
-        a { color: #2D6A4F; }
+        #pointage { --accent: #254d7b; }
+        section:target { outline: 2px solid var(--accent); }
+        h2 { color: var(--accent); margin: 0; font-size: 1.75rem; }
+        h3 { margin: 1.25rem 0 .25rem; font-size: 1.1rem; }
+        p { margin: 0; }
+        .contact { border-top: 1px solid #deded9; margin-top: 1.5rem; padding-top: 1rem; }
+        .contact a { display: inline-block; padding: .65rem 0; font-weight: 650; overflow-wrap: anywhere; }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="logo"><span>🃏📚</span></div>
-        <h1>Support</h1>
-        <p class="subtitle">La Petite École — Application iOS</p>
+    <header>
+        <a href="./">← La Petite École</a>
+        <h1>Aide et contact</h1>
+        <nav aria-label="Choisir une application">
+            <a href="#jeu">Le jeu</a>
+            <a href="#pointage">Pointage</a>
+        </nav>
+    </header>
+    <main>
+        <section id="jeu" aria-labelledby="titre-jeu" tabindex="-1">
+            <h2 id="titre-jeu">Le jeu</h2>
+            <p>Les cartes et les adversaires sont à l’écran. <a href="https://apps.apple.com/ca/app/id6773013803">Le jeu sur l’App Store</a></p>
 
-        <div class="card">
-            <h2>À propos de l'application</h2>
-            <p>La Petite École est un calculateur de points pour le jeu de cartes éducatif du même nom. L'application permet de jouer en local sur un seul appareil ou en multijoueur en ligne avec plusieurs appareils.</p>
+            <h3>Comment apprendre les règles ?</h3>
+            <p>Sur l’écran d’accueil, touchez « Comment jouer ». Pour recevoir des conseils pendant les premiers tours, activez le « Mode nouveau joueur » avant de commencer.</p>
 
-            <h2>Questions fréquentes</h2>
+            <h3>Comment jouer contre l’ordinateur ?</h3>
+            <p>Choisissez le nombre de joueurs, vous compris, puis le niveau des adversaires. Touchez « Commencer » pour distribuer les cartes.</p>
 
-            <div class="faq">
-                <p class="faq-q">Comment démarrer une partie locale ?</p>
-                <p class="faq-a">Depuis l'écran d'accueil, appuyez sur « Partie locale ». Configurez le nombre de joueurs (2 à 6), leurs noms et émojis, puis lancez la partie.</p>
+            <h3>Comment jouer avec un ami ?</h3>
+            <p>Connectez-vous tous les deux à Game Center. Dans Le jeu, touchez « Jouer en ligne » et choisissez votre ami. Il pourra accepter l’invitation depuis l’accueil du jeu.</p>
 
-                <p class="faq-q">Comment jouer en multijoueur ?</p>
-                <p class="faq-a">L'hôte crée une partie en ligne depuis l'écran d'accueil. Un code à 4 chiffres est généré. Les autres joueurs entrent ce code en choisissant « Rejoindre » pour se connecter à la partie.</p>
+            <h3>Comment reprendre une partie ?</h3>
+            <p>Pour une partie locale sauvegardée, touchez « Reprendre la partie » à l’accueil. Pour une partie en ligne, reconnectez-vous à Game Center avec le même compte.</p>
 
-                <p class="faq-q">Comment fonctionne le système de points ?</p>
-                <p class="faq-a">À chaque tour, entrez les points restants de chaque joueur. Les joueurs qui « ouvrent » (réussissent le défi) avancent d'une année. Le premier joueur à compléter l'année 10 en ouvrant gagne la partie !</p>
-
-                <p class="faq-q">Comment corriger les points totaux ?</p>
-                <p class="faq-a">Appuyez sur l'icône crayon (✏️) dans le coin supérieur droit de la section « Points Total » d'un joueur pour modifier manuellement son total.</p>
-
-                <p class="faq-q">Où voir les défis de chaque année ?</p>
-                <p class="faq-a">Appuyez sur le bouton « 📖 Défis » dans la barre d'actions en bas du plateau de jeu. Vous pouvez filtrer par les années des joueurs actifs ou afficher toutes les années.</p>
-
-                <p class="faq-q">L'application fonctionne-t-elle sans Internet ?</p>
-                <p class="faq-a">Oui ! Le mode « Partie locale » fonctionne entièrement hors ligne. Seul le mode multijoueur nécessite une connexion Internet.</p>
+            <div class="contact">
+                <p>Besoin d’aide pour Le jeu ? Indiquez si vous jouiez contre l’ordinateur ou en ligne et à quel moment le problème est survenu.</p>
+                <a href="mailto:petiteecole@Technodb.ca?subject=La%20Petite%20%C3%89cole%20-%20Le%20jeu">petiteecole@Technodb.ca</a>
             </div>
+        </section>
 
-            <h2>Contactez-nous</h2>
-            <p>Vous avez une question, un problème ou une suggestion ? N'hésitez pas à nous écrire.</p>
+        <section id="pointage" aria-labelledby="titre-pointage" tabindex="-1">
+            <h2 id="titre-pointage">Pointage</h2>
+            <p>Vous jouez avec vos cartes et l’app tient le compte. <a href="https://apps.apple.com/ca/app/id6760314293">Pointage sur l’App Store</a></p>
 
-            <div class="contact-box">
-                <p>📧 Envoyez-nous un courriel</p>
-                <a href="mailto:petiteecole@Technodb.ca">petiteecole@Technodb.ca</a>
+            <h3>Comment compter les points sur un seul appareil ?</h3>
+            <p>Choisissez « Partie locale », indiquez le nombre de joueurs (2 à 6) et entrez leurs noms dans l’ordre de jeu. Touchez « Commencer ! ». Vous pouvez jouer hors ligne.</p>
+
+            <h3>Comment partager le pointage sur plusieurs appareils ?</h3>
+            <p>L’hôte choisit « Partie en ligne » et communique le code à quatre chiffres aux autres joueurs. Sur leur appareil, ils choisissent « Rejoindre une partie » et saisissent ce code. Chaque appareil doit être connecté à Internet.</p>
+
+            <h3>Comment suivre les points et les années ?</h3>
+            <p>À la fin de chaque tour, inscrivez les points des cartes qui restent dans chaque main. Indiquez qui a ouvert en réalisant son défi. Ces joueurs passent à l’année suivante.</p>
+
+            <h3>Comment corriger un total ?</h3>
+            <p>Touchez le crayon à côté du total du joueur, corrigez le nombre de points et confirmez.</p>
+
+            <h3>Où trouver les défis de chaque année ?</h3>
+            <p>Touchez « Défis » au bas du plateau pour consulter les défis des joueurs ou ceux de toutes les années.</p>
+
+            <div class="contact">
+                <p>Besoin d’aide pour Pointage ? Indiquez si vous utilisiez un ou plusieurs appareils et décrivez le problème rencontré.</p>
+                <a href="mailto:petiteecole@Technodb.ca?subject=La%20Petite%20%C3%89cole%20-%20Pointage">petiteecole@Technodb.ca</a>
             </div>
-        </div>
-
-        <p class="footer">La Petite École — Version 1.0</p>
-    </div>
+        </section>
+    </main>
+    <footer>
+        <a href="./">Retour à l’accueil</a>
+        <a href="privacy.html">Politique de confidentialité</a>
+    </footer>
 </body>
 </html>

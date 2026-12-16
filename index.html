@@ -3,114 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La Petite École — Jeu de cartes éducatif</title>
+    <title>La Petite École — Le jeu et Pointage</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * { box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-            background: #FDF6E3;
-            color: #1D3557;
-            line-height: 1.7;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem 1rem;
-        }
-        .container {
-            max-width: 500px;
+            margin: auto;
+            max-width: 56rem;
+            padding: clamp(2rem, 8vh, 6rem) 1rem 1rem;
+            background: #fdf6e3;
+            color: #1d3557;
+            font: 1rem/1.55 system-ui, sans-serif;
             text-align: center;
         }
-        .icon {
-            width: 120px;
-            height: 120px;
-            border-radius: 24px;
-            margin: 0 auto 1.5rem;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.12);
-        }
+        h1, h2, p { margin: 0; }
         h1 {
-            font-size: 2rem;
-            color: #2D6A4F;
-            margin-bottom: 0.5rem;
+            font: bold clamp(2.1rem, 6vw, 3.6rem)/1.15 Georgia, serif;
+            color: #23583f;
+            margin-bottom: .5rem;
         }
-        .tagline {
-            font-size: 1.1rem;
-            color: #666;
-            margin-bottom: 2rem;
+        header p { font-size: 1.125rem; }
+        main {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin: 2rem auto 1rem;
         }
-        .description {
-            background: white;
-            border-radius: 16px;
-            padding: 1.5rem;
-            margin-bottom: 2rem;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-            text-align: left;
-        }
-        .features {
-            list-style: none;
-            text-align: left;
-            margin: 1rem 0;
-        }
-        .features li {
-            padding: 0.4rem 0;
-            padding-left: 1.5rem;
-            position: relative;
-        }
-        .features li::before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #2D6A4F;
-            font-weight: bold;
-        }
-        .badge {
-            display: inline-block;
-            margin-top: 1rem;
-        }
-        .badge img {
-            height: 54px;
-        }
-        .links {
-            margin-top: 2rem;
+        article {
+            --accent: #236246;
+            --tint: #e2f3e6;
             display: flex;
-            gap: 1.5rem;
-            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            padding: 1.75rem 1.5rem 1rem;
+            background: white;
+            border: 1px solid #e6e1d5;
+            border-radius: 1.25rem;
+            box-shadow: 0 5px 16px #5139150d;
         }
-        .links a {
-            color: #2D6A4F;
-            font-size: 0.9rem;
+        .pointage { --accent: #254d7b; --tint: #e5effc; }
+        svg {
+            width: 5rem;
+            background: var(--tint);
+            color: var(--accent);
+            border-radius: 50%;
+        }
+        h2 { font-size: 1.75rem; color: var(--accent); margin-top: .5rem; }
+        article p { max-width: 34ch; margin: .5rem 0 1.5rem; }
+        a {
+            display: inline-block;
+            padding: .75rem .5rem;
+            color: var(--accent, #23583f);
+            text-underline-offset: .2em;
+        }
+        a:hover { text-decoration-thickness: 2px; }
+        a:focus-visible { outline: 3px solid #a33d11; outline-offset: 3px; }
+        .store {
+            width: 100%;
+            margin-top: auto;
+            background: var(--accent);
+            border-radius: .75rem;
+            color: white;
+            font-weight: 650;
+            text-decoration: none;
+        }
+        .store:hover { text-decoration: underline; }
+        footer { display: flex; justify-content: center; flex-wrap: wrap; column-gap: 1rem; }
+        @media (max-width: 43rem) {
+            body { padding-top: 1.5rem; }
+            main { grid-template-columns: 1fr; max-width: 26rem; gap: 1rem; margin-top: 1.25rem; }
+            article { padding: 1rem 1rem .5rem; }
+            svg { width: 3.75rem; }
+            h2 { margin: 0; }
+            article p { margin: .25rem 0 1rem; }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>🃏 La Petite École</h1>
-        <p class="tagline">Calculateur de points pour le jeu de cartes éducatif</p>
-
-        <div class="description">
-            <p>Gardez le compte des points facilement pendant vos parties de La Petite École, le jeu de cartes qui fait apprendre en s'amusant !</p>
-            <ul class="features">
-                <li>Partie locale sur un seul appareil (2 à 6 joueurs)</li>
-                <li>Mode multijoueur en ligne entre plusieurs appareils</li>
-                <li>Référence rapide des défis par année</li>
-                <li>Suivi automatique des années et des points</li>
-                <li>Fonctionne sur iPhone et iPad</li>
-            </ul>
-        </div>
-
-        <!-- App Store badge will go here once the app is published -->
-        <!--
-        <div class="badge">
-            <a href="https://apps.apple.com/app/la-petite-ecole/id_XXXXXXXXXX">
-                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Télécharger sur l'App Store">
-            </a>
-        </div>
-        -->
-
-        <div class="links">
-            <a href="privacy.html">Politique de confidentialité</a>
-            <a href="support.html">Support</a>
-        </div>
-    </div>
+    <header>
+        <h1>La Petite École</h1>
+        <p>Vous jouez à l’écran ou avec vos propres cartes ?</p>
+    </header>
+    <main>
+        <article>
+            <svg viewBox="0 0 80 80" fill="white" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <rect x="18" y="21" width="30" height="42" rx="4" transform="rotate(-15 33 42)" fill="currentColor"/>
+                <g transform="rotate(12 48 39)">
+                    <rect x="32" y="16" width="32" height="45" rx="4"/>
+                    <path d="M48 48 38 37C33 30 43 25 48 32 53 25 63 30 58 37Z" fill="#c8433d" stroke="none"/>
+                </g>
+            </svg>
+            <h2>Le jeu</h2>
+            <strong>Jouer à l’écran</strong>
+            <p>Pigez et posez vos cartes pour relever les défis des dix années. Affrontez l’ordinateur ou jouez en ligne avec Game Center.</p>
+            <a class="store" href="https://apps.apple.com/ca/app/id6773013803">Le jeu sur l’App Store <span aria-hidden="true">↗</span></a>
+            <a href="support.html#jeu">Aide pour Le jeu</a>
+        </article>
+        <article class="pointage">
+            <svg viewBox="0 0 80 80" fill="white" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <rect x="20" y="18" width="40" height="46" rx="5"/>
+                <path d="M30 15v8m10-8v8m10-8v8M27 32h26m-26 9h26m-26 9h26M40 32v25" stroke-linecap="round"/>
+                <path d="M45 52 62 35l6 6-17 17-9 3Z" fill="#ffc962" stroke-linejoin="round"/>
+            </svg>
+            <h2>Pointage</h2>
+            <strong>Compter les points à table</strong>
+            <p>Jouez avec vos cartes et notez les points de 2 à 6 joueurs. Suivez l’année et le défi de chacun sur un ou plusieurs appareils.</p>
+            <a class="store" href="https://apps.apple.com/ca/app/id6760314293">Pointage sur l’App Store <span aria-hidden="true">↗</span></a>
+            <a href="support.html#pointage">Aide pour Pointage</a>
+        </article>
+    </main>
+    <footer>
+        <a href="support.html">Aide et contact</a>
+        <a href="privacy.html">Politique de confidentialité</a>
+    </footer>
 </body>
 </html>
